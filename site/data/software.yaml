@@ -373,3 +373,16 @@
   image: /images/software/music.webp
   image_alt: Music showing the Voice, Karaoke, and Guitar navigation and vocal warmup routine.
   demo: https://music.apps.mauriciopoppe.com/
+- id: reader
+  title: Reader
+  first_commit: 2026-12-05
+  order: 5
+  description: A personal RSS reader for Daily Tech Intelligence and Weekly Deep Reads.
+  why: >-
+    I made Reader to consume my daily tech briefings and weekly deep reads in a
+    focused, distraction-free three-pane RSS interface backed by a Cloudflare
+    Worker.
+  technologies: [JavaScript, RSS, Cloudflare Workers]
+  image: /images/software/reader.webp
+  image_alt: Reader showing the library sidebar, briefings list, and an open Daily Tech Intelligence article.
+  demo: https://reader.apps.mauriciopoppe.com/
